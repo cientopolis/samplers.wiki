@@ -57,7 +57,7 @@ Example:
 ## The workflow object
 The workflow object has 2 fields
 - **actionLabel** : String. The label used in the button that starts the TakeSampleActivity
-- **tasks** : Array of Task Objects. The array that defines the workflow with the steps to take the sample
+- **tasks** : Array of [Task Objects](#the-tasks-objects). The array that defines the workflow with the steps to take the sample
 
 Example:
 ```
@@ -140,7 +140,7 @@ Example:
 ### Task object: SelectOne
 - **type** : "SelectOne"
 - **title** : String. The text to show as a title or instructions
-- **options** : Array of SelectOption objects. The options to select
+- **options** : Array of [SelectOption](#selectoption-object) objects. The options to select
 
 Example:
 ```
@@ -167,7 +167,7 @@ Example:
 ### Task object: MultipleSelect
 - **type** : "MultipleSelect"
 - **title** : String. The text to show as a title or instructions
-- **options** : Array of SelectOption objects. The options to select
+- **options** : Array of [SelectOption](#selectoption-object) objects. The options to select
 
 Example:
 ```
