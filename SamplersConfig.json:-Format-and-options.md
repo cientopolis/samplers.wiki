@@ -37,7 +37,7 @@ The application object has 4 fields:
 - **networkConfiguration**: Object. It's the configuration used to send the samples through internet. It has 2 fields
   - **url**: String. The url of the server to send HTTP POST message with the sample.
   - **paramName**: String. The param name of the HTTP POST message used to send the sample.
-- **googleMaps_API_KEY**: [OPTIONAL] String. Your Google API key. Only needed if you will use Location and Maps services (Location Step). If you dont have one, you can [get a Google API key](https://developers.google.com/maps/documentation/android-api/signup)
+- **googleMaps_API_KEY**: [OPTIONAL] String. Your Google API key. Only needed if you will use Location and Maps services (Location Step). If you dont have one, you can [get a Google API key](https://developers.google.com/maps/documentation/android-api/signup){:target="_blank"}
 
 Example:
 ```
