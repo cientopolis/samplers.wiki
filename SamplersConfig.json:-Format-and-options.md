@@ -33,7 +33,7 @@ Example:
 The application object has 4 fields:
 
 - **title**: String. It's the application title or name.
-- **wellcomeMessage**: String. It's the message showed in the MyMainSamplersActivity 
+- **welcomeMessage**: String. It's the message showed in the MyMainSamplersActivity 
 - **networkConfiguration**: Object. It's the configuration used to send the samples through internet. It has 2 fields
   - **url**: String. The url of the server to send HTTP POST message with the sample.
   - **paramName**: String. The param name of the HTTP POST message used to send the sample.
@@ -45,7 +45,7 @@ Example:
 {
   "aplication": {
     "title" : "Samplers Hello World App",
-    "wellcomeMessage" : "Wellcome to your first Samplers App!",
+    "welcomeMessage" : "Welcome to your first Samplers App!",
     "networkConfiguration" : {
       "url" : "http://192.168.1.10/samplers/upload.php",
       "paramName" : "sample"
@@ -217,7 +217,7 @@ Used in task objects of type SelectOne and MultipleSelect. It represents the opt
     
     "aplication": {
     "title" : "Samplers Hello World App",
-    "wellcomeMessage" : "Wellcome to your first Samplers App!",
+    "welcomeMessage" : "Welcome to your first Samplers App!",
     "networkConfiguration" : {
         "url" : "http://192.168.1.10/samplers/upload.php",
         "paramName" : "sample"
