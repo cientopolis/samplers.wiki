@@ -260,23 +260,27 @@ The user is placed on the field, close to the aquatic environment, and using the
       "options" : [
                   {
                    "id":1, 
-                   "text":"No tiene olor"
+                   "text":"No tiene olor",
+                   "nextStepId": 14
                   },
                   {
                    "id":2, 
-                   "text":"Tiene feo olor"
+                   "text":"Tiene feo olor",
+                   "nextStepId": 14
                   },
                   {
                    "id":3, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 14
                   }
                  ]      
     },
     
     {
-    "type": "MultipleSelect",
-    "title" : "Observa junto al curso de agua:",
-    "options" : [
+      "id" : 14,
+      "type": "MultipleSelect",
+      "title" : "Observa junto al curso de agua:",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Aves acuáticas"
@@ -313,7 +317,14 @@ The user is placed on the field, close to the aquatic environment, and using the
                    "id":9, 
                    "text":"Tortugas"
                   }
-                 ]
+                 ],
+      "nextStepId": 15
+    },
+
+    {
+      "id" : 15,
+      "type" : "Information",
+      "text" : "Muchas gracias por colaborar con el pryecto!"
     }
     
 
