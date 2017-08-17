@@ -28,7 +28,7 @@ The user is placed on the field, close to the aquatic environment, and using the
   
   "workflow": {
   "actionLabel" : "Relevemos un curso de Agua",
-    "tasks": [
+    "steps": [
     {
       "id" : 1,
       "type" : "Information",
@@ -84,131 +84,180 @@ The user is placed on the field, close to the aquatic environment, and using the
       "options" : [
                   {
                    "id":1, 
-                   "text":"Industrias"
+                   "text":"Industrias",
+                   "nextStepId": 6
                   },
                   {
                    "id":2, 
-                   "text":"Ciudad con Edificios"
+                   "text":"Ciudad con Edificios",
+                   "nextStepId": 6
                   },
                   {
                    "id":3, 
-                   "text":"Barrio de Casas"
+                   "text":"Barrio de Casas",
+                   "nextStepId": 6
                   },
                   {
                    "id":4, 
-                   "text":"Campo"
+                   "text":"Campo",
+                   "nextStepId": 6
                   },
                   {
                    "id":5, 
-                   "text":"Zona Natural"
+                   "text":"Zona Natural",
+                   "nextStepId": 6
                   },
                   {
                    "id":6, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 6
                   }
                  ]      
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Hay ganado cerca del sitio?",
-    "options" : [
+      "id" : 6,
+      "type": "SelectOne",
+      "title" : "¿Hay ganado cerca del sitio?",
+      "options" : [
                   {
                    "id":1, 
-                   "text":"Mucho, junto"
+                   "text":"Mucho, junto",
+                   "nextStepId": 7
                   },
                   {
                    "id":2, 
-                   "text":"Mucho, disperso"
+                   "text":"Mucho, disperso",
+                   "nextStepId": 7
                   },
                   {
                    "id":3, 
-                   "text":"Poco"
+                   "text":"Poco",
+                   "nextStepId": 7
                   },
                   {
                    "id":4, 
-                   "text":"No hay ganado"
+                   "text":"No hay ganado",
+                   "nextStepId": 8
                   },
                   {
                    "id":5, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 8
                   }
                  ]      
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Cómo son los arboles?",
-    "options" : [
+      "id" : 7,
+      "type" : "Photo",
+      "text" : "Tome una foto del ganado que hay cerca del sitio",
+      "nextStepId": 8
+    },
+
+    {
+      "id" : 8,
+      "type": "SelectOne",
+      "title" : "¿Cómo son los arboles?",
+      "options" : [
                   {
                    "id":1, 
-                   "text":"árboles poco variados"
+                   "text":"árboles poco variados",
+                   "nextStepId": 9
                   },
                   {
                    "id":2, 
-                   "text":"árboles muy variados"
+                   "text":"árboles muy variados",
+                   "nextStepId": 9
                   },
                   {
                    "id":3, 
-                   "text":"Sin árboles"
+                   "text":"Sin árboles",
+                   "nextStepId": 10
                   },
                   {
                    "id":4, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 10
                   }
                  ]      
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Hay plantas acuáticas?",
-    "options" : [
+      "id" : 9,
+      "type" : "Photo",
+      "text" : "Tome una foto del ganado que hay cerca del sitio",
+      "nextStepId": 10
+    },
+
+    {
+      "id" : 10,
+      "type": "SelectOne",
+      "title" : "¿Hay plantas acuáticas?",
+      "options" : [
                   {
                    "id":1, 
-                   "text":"Muchas"
+                   "text":"Muchas",
+                   "nextStepId": 11
                   },
                   {
                    "id":2, 
-                   "text":"Algunas"
+                   "text":"Algunas",
+                   "nextStepId": 11
                   },
                   {
                    "id":3, 
-                   "text":"No hay"
+                   "text":"No hay",
+                   "nextStepId": 12
                   },
                   {
                    "id":4, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 12
                   }
                  ]      
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Es transparente el agua?",
-    "options" : [
+      "id" : 11,
+      "type" : "Photo",
+      "text" : "Tome una foto del ganado que hay cerca del sitio",
+      "nextStepId": 12
+    },
+
+    {
+      "id" : 12,
+      "type": "SelectOne",
+      "title" : "¿Es transparente el agua?",
+      "options" : [
                   {
                    "id":1, 
-                   "text":"Clara"
+                   "text":"Clara",
+                   "nextStepId": 13
                   },
                   {
                    "id":2, 
-                   "text":"Marrón"
+                   "text":"Marrón",
+                   "nextStepId": 13
                   },
                   {
                    "id":3, 
-                   "text":"Oscura"
+                   "text":"Oscura",
+                   "nextStepId": 13
                   },
                   {
                    "id":4, 
-                   "text":"No lo sé"
+                   "text":"No lo sé",
+                   "nextStepId": 13
                   }
                  ]      
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Tiene mal olor?",
-    "options" : [
+      "id" : 13,
+      "type": "SelectOne",
+      "title" : "¿Tiene mal olor?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"No tiene olor"
