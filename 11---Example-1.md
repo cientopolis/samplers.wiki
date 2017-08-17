@@ -1,60 +1,87 @@
 ## Example 1
-Una posible aplicación de nuestro framework es la generación de una aplicación como appEAR. 
-AppEAR es un proyecto de ciencia ciudadana para cuidar y aprender de nuestros ambientes acuáticos.
-El usuario se ubica en el lugar, responde a algunas preguntas acerca de las características del ambiente acuático que se está relevando, toma algunas fotografías y envía la evaluación por internet.
 
+A posible case use of Samplers is to build an application like [appEAR](http://www.app-ear.com.ar/).
+AppEAR is a citizen science project to learn and care about our aquatic environments.
+The user is placed on the field, close to the aquatic environment, and using the app answers a few questions about the place and takes some photos. Then the evaluation is sent via internet.
+
+
+
+### JSON to generate the app (Samplers v0.4):
 
 ``` json
 
 {
   "project": {
-  "app_path" : "app/src/main/java/com/example/myApplication/",
-  "package_name" : "com.example.appEARLikeApp"
+  "app_path" : "app/src/main/java/ar/com/app-ear/appEARApp/",
+  "package_name" : "ar.com.app-ear.appEARApp"
   } ,
   
   "aplication": {
-  "title" : "Relevamiento de Cursos de Agua",
-  "wellcomeMessage" : "Bienvenido a esta aplicación de ejmplo que intenta ser como appEAR",
+  "title" : "appEAR",
+  "wellcomeMessage" : "Bienvenido a la aplicación de appEAR para relevamiento de cursos de agua",
   "networkConfiguration" : {
-      "url" : "http://192.168.1.10/samplers/upload.php",
+      "url" : "http://www.app-ear.com.ar/samples/upload.php",
       "paramName" : "sample"
-      }
+      },
+  "googleMaps_API_KEY" : "YOUR_GENERATED_GOOGLE_API_KEY"
   } ,
   
   "workflow": {
   "actionLabel" : "Relevemos un curso de Agua",
     "tasks": [
     {
+      "id" : 1,
       "type" : "Information",
-      "text" : "A continuación haremos una serie de preguntas sobre el curso de agua que quiere relevar."
+      "text" : "A continuación haremos una serie de preguntas sobre el curso de agua que quiere relevar.",
+      "nextStepId": 2
     },
     {
-    "type": "SelectOne",
-    "title" : "¿Qué tipo de ambiente es?",
-    "options" : [
+      "id" : 2,
+      "type": "SelectOne",
+      "title" : "¿Qué tipo de ambiente es?",
+      "options" : [
                   {
                    "id":1, 
-                   "text":"Río de montaña"
+                   "text":"Río de montaña",
+                   "nextStepId": 3
                   },
                   {
                    "id":2, 
-                   "text":"Río de llanura"
+                   "text":"Río de llanura",
+                   "nextStepId": 3
                   },
                   {
                    "id":3, 
-                   "text":"Laguna"
+                   "text":"Laguna",
+                   "nextStepId": 3
                   },
                   {
                    "id":4, 
-                   "text":"Estuario"
+                   "text":"Estuario",
+                   "nextStepId": 3
                   }
                  ]
     },
 
     {
-    "type": "SelectOne",
-    "title" : "¿Qué hay alrededor del lugar?",
-    "options" : [
+      "id" : 3,
+      "type" : "Photo",
+      "text" : "Tome una foto del curso de agua",
+      "nextStepId": 4
+    },
+    
+    {
+      "id" : 4,
+      "type" : "Photo",
+      "text" : "Tome una foto del curso de agua, desde un ángulo diferente",
+      "nextStepId": 5
+    },
+
+    {
+      "id" : 5,
+      "type": "SelectOne",
+      "title" : "¿Qué hay alrededor del lugar?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Industrias"
@@ -238,17 +265,9 @@ El usuario se ubica en el lugar, responde a algunas preguntas acerca de las cara
                    "text":"Tortugas"
                   }
                  ]
-    },
-    
-    {
-      "type" : "Photo",
-      "text" : "Tome una foto del curso de agua"
-    },
-    
-     {
-      "type" : "Photo",
-      "text" : "Tome una foto del curso de agua, desde un ángulo diferente"
     }
+    
+
     ]
   }
 }
