@@ -4,6 +4,8 @@ A posible case use of Samplers is to build an application like [appEAR](http://w
 AppEAR is a citizen science project to learn and care about our aquatic environments.
 The user is placed on the field, close to the aquatic environment, and using the app answers a few questions about the place and takes some photos. Then the evaluation is sent via internet.
 
+### Flowchart
+![appEAR Flowchart](Flujo AppEAR.png)
 
 
 ### JSON to generate the app (Samplers v0.4):
