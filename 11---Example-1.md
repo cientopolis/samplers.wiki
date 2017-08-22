@@ -186,7 +186,7 @@ The user is placed on the field, close to the aquatic environment, and using the
     {
       "id" : 9,
       "type" : "Photo",
-      "text" : "Tome una foto del ganado que hay cerca del sitio",
+      "text" : "Tome una foto de los árboles que hay cerca del sitio",
       "nextStepId": 10
     },
 
@@ -221,7 +221,7 @@ The user is placed on the field, close to the aquatic environment, and using the
     {
       "id" : 11,
       "type" : "Photo",
-      "text" : "Tome una foto del ganado que hay cerca del sitio",
+      "text" : "Tome una foto de las plantas acuáticas que hay en el sitio",
       "nextStepId": 12
     },
 
