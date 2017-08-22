@@ -5,7 +5,8 @@ AppEAR is a citizen science project to learn and care about our aquatic environm
 The user is placed on the field, close to the aquatic environment, and using the app answers a few questions about the place and takes some photos. Then the evaluation is sent via internet.
 
 ### Flowchart
-![appEAR Flowchart](https://image.prntscr.com/image/-EZ4cXfZTVWhzN_U2HXhEA.png)
+[![appEAR Flowchart](https://image.prntscr.com/image/-EZ4cXfZTVWhzN_U2HXhEA.png)](https://prnt.sc/gbszhu)
+
 
 
 ### JSON to generate the app (Samplers v0.4):
