@@ -22,16 +22,32 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
   } ,
   
   "workflow": {
-  "actionLabel" : "Relieve insects",
+    "actionLabel" : "Relieve insects",
     "tasks": [
     {
-      "type" : "Information",
-      "text" : "A continuación haremos una serie de preguntas sobre el insecto que acaba de encontrar"
+      "id" : 1,
+      "type" : "Photo",
+      "text" : "Please, take a photo of the insect",
+      "nextStepId": 2
+    },
+    
+    {
+      "id" : 2,
+      "type" : "Photo",
+      "text" : "Intente acercar un objeto para comparar el tamaño del insecto (billete, tarjeta, lapicera, etc)",
+      "nextStepId": 3
     },
     {
-    "type": "MultipleSelect",
-    "title" : "¿Cómo se desplaza?",
-    "options" : [
+      "id" : 3,
+      "type" : "Information",
+      "text" : "A continuación haremos una serie de preguntas sobre el insecto que acaba de encontrar",
+      "nextStepId": 4
+    },
+    {
+      "id" : 2,
+      "type": "MultipleSelect",
+      "title" : "¿Cómo se desplaza?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Camina"
@@ -48,9 +64,10 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     },
 
     {
-    "type": "SelectOne",
-    "title" : "¿Cuántas patas tiene?",
-    "options" : [
+      "id" : 1,
+      "type": "SelectOne",
+      "title" : "¿Cuántas patas tiene?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Dos"
@@ -75,9 +92,10 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Tiene antenas?",
-    "options" : [
+      "id" : 1,
+      "type": "SelectOne",
+      "title" : "¿Tiene antenas?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Si"
@@ -94,9 +112,10 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     },
     
     {
-    "type": "SelectOne",
-    "title" : "¿Qué tamaño tiene?",
-    "options" : [
+      "id" : 1,
+      "type": "SelectOne",
+      "title" : "¿Qué tamaño tiene?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"pequeño (como un mosquito)"
@@ -117,9 +136,10 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     },
     
     {
-    "type": "MultipleSelect",
-    "title" : "¿Qué colores tiene?",
-    "options" : [
+      "id" : 1,
+      "type": "MultipleSelect",
+      "title" : "¿Qué colores tiene?",
+      "options" : [
                   {
                    "id":1, 
                    "text":"Verde"
@@ -145,17 +165,8 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
                    "text":"Blanco"
                   }
                  ]      
-    },
-    
-    {
-      "type" : "Photo",
-      "text" : "Tome una foto del insecto"
-    },
-    
-    {
-      "type" : "Photo",
-      "text" : "Intente acercar un objeto para comparar el tamaño del insecto (billete, tarjeta, lapicera, etc)"
-    }
+    }   
+
     ]
   }
 }
