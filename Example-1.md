@@ -1,4 +1,4 @@
-## Example 1
+## AppEAR
 
 A posible case use of Samplers is to build an application like [appEAR](http://www.app-ear.com.ar/).
 AppEAR is a citizen science project to learn and care about our aquatic environments.
