@@ -21,7 +21,7 @@ The user is placed on the field, close to the aquatic environment, and using the
   
   "aplication": {
   "title" : "appEAR",
-  "wellcomeMessage" : "Bienvenido a la aplicación de appEAR para relevamiento de cursos de agua",
+  "welcomeMessage" : "Bienvenido a la aplicación de appEAR para relevamiento de cursos de agua",
   "networkConfiguration" : {
       "url" : "http://www.app-ear.com.ar/samples/upload.php",
       "paramName" : "sample"
