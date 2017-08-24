@@ -34,59 +34,54 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     {
       "id" : 2,
       "type" : "Photo",
-      "text" : "Intente acercar un objeto para comparar el tamaño del insecto (billete, tarjeta, lapicera, etc)",
+      "text" : "Put an object next to the insect to compare its size (a bill, a card, a pen, etc.)",
       "nextStepId": 3
     },
     {
       "id" : 3,
-      "type" : "Information",
-      "text" : "A continuación haremos una serie de preguntas sobre el insecto que acaba de encontrar",
-      "nextStepId": 4
-    },
-    {
-      "id" : 2,
       "type": "MultipleSelect",
-      "title" : "¿Cómo se desplaza?",
+      "title" : "How it moves?",
       "options" : [
                   {
                    "id":1, 
-                   "text":"Camina"
+                   "text":"It walks"
                   },
                   {
                    "id":2, 
-                   "text":"Vuela"
+                   "text":"It flies"
                   },
                   {
                    "id":3, 
-                   "text":"Se arrastra"
+                   "text":"It crawls"
                   }
-                 ]
+                 ],
+      "nextStepId": 4
     },
 
     {
-      "id" : 1,
+      "id" : 4,
       "type": "SelectOne",
-      "title" : "¿Cuántas patas tiene?",
+      "title" : "¿How many legs does it have?",
       "options" : [
                   {
                    "id":1, 
-                   "text":"Dos"
+                   "text":"Four",
+                   "nextStepId": 5
                   },
                   {
                    "id":2, 
-                   "text":"Cuatro"
+                   "text":"Six",
+                   "nextStepId": 5
                   },
                   {
                    "id":3, 
-                   "text":"Seis"
+                   "text":"eight",
+                   "nextStepId": 5
                   },
                   {
                    "id":4, 
-                   "text":"Ocho"
-                  },
-                  {
-                   "id":5, 
-                   "text":"No lo sé"
+                   "text":"I don't know",
+                   "nextStepId": 5
                   }
                  ]      
     },
