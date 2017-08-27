@@ -162,7 +162,7 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
                   {
                    "id":5, 
                    "text":"Yellow"
-                  }
+                  },
                   {
                    "id":5, 
                    "text":"White"
