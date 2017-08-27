@@ -167,9 +167,14 @@ A possible application that can be built is an application to relieve insects. T
                    "id":5, 
                    "text":"White"
                   }
-                 ]      
-    }   
-
+                 ],
+      "nextStepId": 8
+    },   
+    {
+      "id" = 8,
+      "type": "Location",
+      "title" : "Please set the location where the insect was found",
+    }
     ]
   }
 }
