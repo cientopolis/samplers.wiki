@@ -69,17 +69,17 @@ A possible application that can be built is an application to relieve insects. T
       "options" : [
                   {
                    "id":1, 
-                   "text":"Four",
+                   "text":"4 (Four)",
                    "nextStepId": 5
                   },
                   {
                    "id":2, 
-                   "text":"Six",
+                   "text":"6 (Six)",
                    "nextStepId": 5
                   },
                   {
                    "id":3, 
-                   "text":"eight",
+                   "text":"8 (Eight)",
                    "nextStepId": 5
                   },
                   {
