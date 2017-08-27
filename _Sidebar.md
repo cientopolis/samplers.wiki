@@ -1,4 +1,4 @@
-* [Home](https://github.com/cientopolis/samplers/wiki)
+* [Home]()
 * [Install]()
 * [Instantiate]()
 * [SamplersConfig.json: Format and options](SamplersConfig.json:-Format-and-options)
