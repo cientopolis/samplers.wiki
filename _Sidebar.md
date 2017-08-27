@@ -1,7 +1,7 @@
 * [Home]()
 * [Install]()
 * [Instantiate]()
-* [SamplersConfig.json: Format and options](SamplersConfig.json:-Format-and-options)
+* [SamplersConfig.json: Format and options](https://github.com/cientopolis/samplers/wiki/SamplersConfig.json:-Format-and-options)
   * [Project]()
   * [Application]()
   * [Workflow]()
