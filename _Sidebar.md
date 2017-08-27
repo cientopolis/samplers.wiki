@@ -1,7 +1,7 @@
 * [Home]()
 * [Install](Install)
 * [Instantiate](Instantiate)
-  * [Manually]()
+  * [Manually](Manually-Instantiation)
   * [Using gradle class generator]()
 * [SamplersConfig.json: Format and options](https://github.com/cientopolis/samplers/wiki/SamplersConfig.json:-Format-and-options)
   * [Project]()
