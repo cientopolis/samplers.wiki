@@ -37,6 +37,7 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
       "text" : "Put an object next to the insect to compare its size (a bill, a card, a pen, etc.)",
       "nextStepId": 3
     },
+
     {
       "id" : 3,
       "type": "MultipleSelect",
@@ -87,77 +88,84 @@ Otra posible aplicación que se puede construir es una aplicación para relevar 
     },
     
     {
-      "id" : 1,
+      "id" : 5,
       "type": "SelectOne",
-      "title" : "¿Tiene antenas?",
+      "title" : "Does it have antennas?",
       "options" : [
                   {
                    "id":1, 
-                   "text":"Si"
+                   "text":"Yes",
+                   "nextStepId": 6
                   },
                   {
                    "id":2, 
-                   "text":"No"
+                   "text":"No",
+                   "nextStepId": 6
                   },
                   {
                    "id":3, 
-                   "text":"No lo sé"
+                   "text":"I don't know",
+                   "nextStepId": 6
                   }
                  ]      
     },
     
     {
-      "id" : 1,
+      "id" : 6,
       "type": "SelectOne",
-      "title" : "¿Qué tamaño tiene?",
+      "title" : "What size it has?",
       "options" : [
                   {
                    "id":1, 
-                   "text":"pequeño (como un mosquito)"
+                   "text":"small (like a mosquito)",
+                   "nextStepId": 7
                   },
                   {
                    "id":2, 
-                   "text":"mediano (como una libélula)"
+                   "text":"medium (like a dragon-fly)",
+                   "nextStepId": 7
                   },
                   {
                    "id":3, 
-                   "text":"grande (como una langosta)"
+                   "text":"big (like a locust)",
+                   "nextStepId": 7
                   },
                   {
                    "id":4, 
-                   "text":"No lo sé"
+                   "text":"I don't know",
+                   "nextStepId": 7
                   }
                  ]      
     },
     
     {
-      "id" : 1,
+      "id" : 7,
       "type": "MultipleSelect",
-      "title" : "¿Qué colores tiene?",
+      "title" : "What colors does it have?",
       "options" : [
                   {
                    "id":1, 
-                   "text":"Verde"
+                   "text":"Green"
                   },
                   {
                    "id":2, 
-                   "text":"Marrón"
+                   "text":"Brown"
                   },
                   {
                    "id":3, 
-                   "text":"Negro"
+                   "text":"Black"
                   },
                   {
                    "id":4, 
-                   "text":"Rojo"
+                   "text":"Red"
                   },
                   {
                    "id":5, 
-                   "text":"Amarillo"
+                   "text":"Yellow"
                   }
                   {
                    "id":5, 
-                   "text":"Blanco"
+                   "text":"White"
                   }
                  ]      
     }   
