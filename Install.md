@@ -27,3 +27,5 @@
         compile project(":samplersFramework")
       }
       ```
+4. Instantiate:
+  Instantiation can be done [manually]() or using [gradle class generator]().
