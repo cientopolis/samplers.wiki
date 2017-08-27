@@ -1,4 +1,4 @@
-## Example 2 application
+## Application to relieve insects
 
 A possible application that can be built is an application to relieve insects. The user answers some questions regarding the insect that wants to relieve, takes some photos and sends the sample online. 
 
