@@ -116,7 +116,7 @@ A possible application that can be built is an application to relieve insects. T
     {
       "id" : 6,
       "type": "SelectOne",
-      "title" : "What size it has?",
+      "title" : "What size does it have?",
       "options" : [
                   {
                    "id":1, 
