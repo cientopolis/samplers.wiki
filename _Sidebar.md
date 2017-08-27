@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](Home)
 * [Install](Install)
 * [Instantiate](Instantiate)
   * [Manually](Manually-Instantiation)
