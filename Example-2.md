@@ -1,6 +1,6 @@
 ## Example 2 application
 
-Otra posible aplicación que se puede construir es una aplicación para relevar insectos. El usuario responde algunas preguntas con respecto al insecto que quiere relevar, toma algunas fotos y envía la muestra por internet. Enlace al JSON que construye la aplicación.
+A possible application that can be built is an application to relieve insects. The user answers some questions regarding the insect that wants to relieve, takes some photos and sends the sample online. 
 
 ### JSON to generate the app (Samplers v0.4):
 
