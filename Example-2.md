@@ -65,7 +65,7 @@ A possible application that can be built is an application to relieve insects. T
     {
       "id" : 4,
       "type": "SelectOne",
-      "title" : "¿How many legs does it have?",
+      "title" : "How many legs does it have?",
       "options" : [
                   {
                    "id":1, 
