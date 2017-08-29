@@ -26,7 +26,7 @@ A possible application that can be built is an application to relieve insects. T
   
   "workflow": {
     "actionLabel" : "Relieve insects",
-    "tasks": [
+    "steps": [
     {
       "id" : 1,
       "type" : "Photo",
