@@ -14,7 +14,7 @@ A possible application that can be built is an application to relieve insects. T
   "package_name" : "com.example.insects"
   } ,
   
-  "aplication": {
+  "application": {
   "title" : "Insect Survey",
   "welcomeMessage" : "Welcome to the application to relieve insects and discover species that have advanced due to climate change",
   "networkConfiguration" : {
