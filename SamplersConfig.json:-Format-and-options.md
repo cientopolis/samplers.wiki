@@ -19,10 +19,6 @@ SamplersConfig.json is a JSon file with 3 objects:
 
 
 
-## The Tasks objects
-The tasks objects are used to configure the steps of the workflow used to take the sample. 
-Each one has a **type** field (String) that define the kind of step, and depending on it the task object has other fields.
-You can combine tasks objects of diferents types and repeat task obejcts of the same type with diferent values.
 
 ### Task object: Information
 - **type** : "Information"
