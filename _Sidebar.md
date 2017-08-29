@@ -7,7 +7,7 @@
   * [Project](Project)
   * [Application](Application)
   * [Workflow](Workflow)
-    * [Steps:]()
+    * [Steps:](Steps)
       * [Show Information]()
       * [Take a Photo]()
       * [Get the GPS Location]()
