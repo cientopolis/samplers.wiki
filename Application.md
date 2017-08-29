@@ -1,4 +1,4 @@
-## The aplication object
+## The application object
 The application object has 4 fields:
 
 - **title**: String. It's the application title or name.
@@ -12,7 +12,7 @@ The application object has 4 fields:
 Example:
 ```
 {
-  "aplication": {
+  "application": {
     "title" : "Samplers Hello World App",
     "welcomeMessage" : "Welcome to your first Samplers App!",
     "networkConfiguration" : {
