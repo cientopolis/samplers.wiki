@@ -13,13 +13,13 @@ Example:
         "id" : 1,
         "type" : "Information",
         "text" : "Please, follow the instructions",
-        "nextStepId" : 2,
+        "nextStepId" : 2
       },
       {
         "id" : 2,
         "type" : "Location",
         "text" : "Please, positionate the sample on the map",
-        "nextStepId" : 3,
+        "nextStepId" : 3
       },
       {
         "id" : 3,
