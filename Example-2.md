@@ -19,7 +19,7 @@ The user is placed on the field, close to the aquatic environment, and using the
   "package_name" : "ar.com.app-ear.appEARApp"
   } ,
   
-  "aplication": {
+  "application": {
   "title" : "appEAR",
   "welcomeMessage" : "Bienvenido a la aplicación de appEAR para relevamiento de cursos de agua",
   "networkConfiguration" : {
