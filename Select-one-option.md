@@ -6,6 +6,7 @@
 Example:
 ```
 {
+  "id" : 1,
   "type" : "SelectOne",
   "title" : "Select one option",
   "options" : [
@@ -21,7 +22,8 @@ Example:
       "id":3,
       "text":"Option 3"
     }
-  ]
+  ],
+  "nextStepId" : 2
 }
 ```
 
