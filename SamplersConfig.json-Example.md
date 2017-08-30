@@ -1,4 +1,4 @@
-## Complete example:
+## Complete example of a valid SamplersConfig.json file:
   ```json
   {
     "project": {
