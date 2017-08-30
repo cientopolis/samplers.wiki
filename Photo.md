@@ -5,7 +5,9 @@
 Example:
 ```
 {
+  "id" : 1,
   "type" : "Photo",
-  "text" : "Take a photo of your cat"
+  "text" : "Take a photo of your cat",
+  "nextStepId" : 2
 }
 ```
