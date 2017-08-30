@@ -1,0 +1,82 @@
+## Complete example:
+  ```json
+  {
+    "project": {
+    "app_path" : "app/src/main/java/com/example/myApplication/",
+    "package_name" : "com.example.myApplication"
+    } ,
+    
+    "aplication": {
+    "title" : "Samplers Hello World App",
+    "welcomeMessage" : "Welcome to your first Samplers App!",
+    "networkConfiguration" : {
+        "url" : "http://192.168.1.10/samplers/upload.php",
+        "paramName" : "sample"
+        },
+    "googleMaps_API_KEY" : "your_google_maps_API_KEY"
+    } ,
+    
+    "workflow": {
+    "actionLabel" : "Take a sample",
+      "tasks": [
+      {
+        "type" : "Information",
+        "text" : "Please, follow the instructions"
+      },
+      {
+        "type" : "Location",
+        "text" : "Please, positionate the sample on the map"
+      },
+      {
+      "type": "MultipleSelect",
+      "title" : "Select what you see",
+      "options" : [
+                    {
+                     "id":1, 
+                     "text":"Trees"
+                    },
+                    {
+                     "id":2, 
+                     "text":"Trash"
+                    },
+                    {
+                     "id":3, 
+                     "text":"Water"
+                    },
+                    {
+                     "id":4, 
+                     "text":"Animals"
+                    }
+                   ]
+      },
+
+      {
+      "type": "SelectOne",
+      "title" : "Select one",
+      "options" : [
+                    {
+                     "id":1, 
+                     "text":"Option 1"
+                    },
+                    {
+                     "id":2, 
+                     "text":"Option 2"
+                    },
+                    {
+                     "id":3, 
+                     "text":"Option 3"
+                    },
+                    {
+                     "id":4, 
+                     "text":"Option 4"
+                    }
+                   ]      
+      },
+      {
+        "type" : "Photo",
+        "text" : "Take a photo of your cat"
+      }
+      ]
+    }
+  }
+  ```
