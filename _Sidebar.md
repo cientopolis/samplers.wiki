@@ -2,7 +2,7 @@
 * [Install](Install)
 * [Instantiate](Instantiate)
   * [Manually](Manually-Instantiation)
-  * [Using gradle class generator]()
+  * [Using gradle class generator](Gradle-class-generator)
 * [SamplersConfig.json: Format and options](https://github.com/cientopolis/samplers/wiki/SamplersConfig.json:-Format-and-options)
   * [Project](Project)
   * [Application](Application)
