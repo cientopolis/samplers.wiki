@@ -24,3 +24,14 @@ Example:
   ]
 }
 ```
+
+### SelectOption Object
+Used in task objects of type SelectOne and MultipleSelect. It represents the options to select. It has 2 fields:
+- **id** : Int. The unique identifier of the option
+- **text** : String. The text to show to select
+```
+{
+  "id":1,
+  "text":"Option 1"
+}
+```
