@@ -1,0 +1,42 @@
+
+### Step object: MultipleSelect
+- **type** : "MultipleSelect"
+- **title** : String. The text to show as a title or instructions
+- **options** : Array of [SelectOption](#selectoption-object) objects. The options to select
+
+Example:
+```
+{
+  "type" : "MultipleSelect",
+  "title" : "Select what you see",
+  "options" : [
+    {
+      "id":1,
+      "text":"Trees"
+    },
+    {
+      "id":2,
+      "text":"Trash"
+    },
+    {
+      "id":3,
+      "text":"Water"
+    },
+    {
+      "id":4,
+      "text":"Animals"
+    }
+  ]
+}
+```
+
+### SelectOption Object
+Used in task objects of type SelectOne and MultipleSelect. It represents the options to select. It has 2 fields:
+- **id** : Int. The unique identifier of the option
+- **text** : String. The text to show to select
+```
+{
+  "id":1,
+  "text":"Option 1"
+}
+```
