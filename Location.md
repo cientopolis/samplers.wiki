@@ -5,7 +5,9 @@
 Example:
 ```
 {
+  "id" : 1,
   "type" : "Location",
-  "text" : "Please, positionate the sample on the map"
+  "text" : "Please, positionate the sample on the map",
+  "nextStepId" : 2
 }
 ```
