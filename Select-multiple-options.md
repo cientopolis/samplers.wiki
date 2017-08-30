@@ -2,7 +2,7 @@
 ### Step object: MultipleSelect
 - **type** : "MultipleSelect"
 - **title** : String. The text to show as a title or instructions
-- **options** : Array of [SelectOption](#selectoption-object) objects. The options to select
+- **options** : Array of [MultipleSelectOption](#multipleselectselectoption-object) objects. The options to select
 
 Example:
 ```
@@ -32,8 +32,8 @@ Example:
 }
 ```
 
-### SelectOption Object
-Used in task objects of type SelectOne and MultipleSelect. It represents the options to select. It has 2 fields:
+### MultipleSelectOption Object
+Used in step objects of type MultipleSelect. It represents the options to select. It has 2 fields:
 - **id** : Int. The unique identifier of the option
 - **text** : String. The text to show to select
 ```
