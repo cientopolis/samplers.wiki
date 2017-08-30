@@ -17,6 +17,6 @@ SamplersConfig.json is a JSon file with 3 objects:
 * [The application object](Application)
 * [The workflow object](Workflow)
 
-You can find a {complete example here](SamplersConfig.json-Example)
+You can find a [complete example here](SamplersConfig.json-Example)
 
 
