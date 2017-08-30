@@ -7,6 +7,7 @@
 Example:
 ```
 {
+  "id" : 1,
   "type" : "MultipleSelect",
   "title" : "Select what you see",
   "options" : [
@@ -26,7 +27,8 @@ Example:
       "id":4,
       "text":"Animals"
     }
-  ]
+  ],
+  "nextStepId" : 2
 }
 ```
 
