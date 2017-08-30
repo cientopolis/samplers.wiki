@@ -2,7 +2,7 @@
 ### Step object: MultipleSelect
 - **type** : "MultipleSelect"
 - **title** : String. The text to show as a title or instructions
-- **options** : Array of [MultipleSelectOption](#multipleselectselectoption-object) objects. The options to select
+- **options** : Array of [MultipleSelectOption](#multipleselectoption-object) objects. The options to select
 
 Example:
 ```
