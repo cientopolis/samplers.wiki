@@ -14,6 +14,7 @@
       * [Select one option](Select-one-option)
       * [Select multiple options](Select-multiple-options)
       * [Insert Text](Insert-Text)
+  * [Example of SamplersConfig.json](SamplersConfig.json-Example)
 * [Examples of use (use cases)](Examples-of-use-(use-cases))
   * [Example 1](Example-1)
   * [Example 2](Example-2)
