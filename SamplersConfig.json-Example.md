@@ -1,12 +1,12 @@
 ## Complete example of a valid SamplersConfig.json file:
   ```json
-  {
-    "project": {
+{
+  "project": {
     "app_path" : "app/src/main/java/com/example/myApplication/",
     "package_name" : "com.example.myApplication"
-    } ,
+  } ,
     
-    "aplication": {
+  "aplication": {
     "title" : "Samplers Hello World App",
     "welcomeMessage" : "Welcome to your first Samplers App!",
     "networkConfiguration" : {
@@ -14,7 +14,7 @@
         "paramName" : "sample"
         },
     "googleMaps_API_KEY" : "your_google_maps_API_KEY"
-    } ,
+  } ,
     
   "workflow": {
     "actionLabel" : "Take a sample",
