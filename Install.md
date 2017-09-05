@@ -17,6 +17,7 @@
         // if not added automatically, add this dependency 
         // you should use the latest version e.j. 25.+
         compile 'com.android.support:design:24.2.1' 
+        compile 'com.android.support.constraint:constraint-layout:1.0.2'
 
         // if you will use maps and location services, add this dependencies 
         // you should use the latest version 
