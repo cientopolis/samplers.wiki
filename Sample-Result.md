@@ -29,13 +29,12 @@ java.lang.Object -> Sample
 
 | Public methods |  |  |
 | ------------- |-------------| -----|
-| void | addStepResult(StepResult stepResult) |  |
-| List<StepResult>| getStepResults()|    |
+| Long |  getId() |     |
+| void | setId(Long id) |     |
 | Date | getStartDateTime() |     |
 | Date | getEndDateTime() |     |
 | void | setStartDateTime(Date startDateTime) |     |
 | void | setEndDateTime(Date endDateTime) |     |
-| Long |  getId() |     |
-| void | setId(Long id) |     |
-
+| void | addStepResult(StepResult stepResult) |  |
+| List<StepResult>| getStepResults()|    |
 
