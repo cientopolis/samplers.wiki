@@ -3,7 +3,7 @@
 A possible application that can be built is an application to relieve insects. The user answers some questions regarding the insect that wants to relieve, takes some photos and sends the sample online. 
 
 ### Flowchart:
-[![Example 2 Flowchart](https://image.prntscr.com/image/r-hSO3XxR1uYaBW-3vAm3Q.png)](https://prnt.sc/gdsuw7)
+[![Example 2 Flowchart](https://github.com/cientopolis/samplers/blob/master/images/Flujo-AppEAR.png)](https://github.com/cientopolis/samplers/blob/master/images/Flujo-AppEAR.png)
 
 ### JSON to generate the app (Samplers v0.4):
 
