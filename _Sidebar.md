@@ -24,3 +24,5 @@
   * [Style and Colors](Customizing-Style-and-Colors)
   * [Language](Customizing-Language)
 * [The Sample Result](Sample-Result)
+* [Javadoc](Javadoc)
+  * [Sample](Sample-Class)
