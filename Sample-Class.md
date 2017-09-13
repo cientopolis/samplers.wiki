@@ -36,10 +36,6 @@
 extends java.lang.Object
 implements java.io.Serializable</pre>
 <div class="block">Created by Xavier on 07/02/2017.</div>
-<dl>
-<dt><span class="seeLabel">See Also:</span></dt>
-<dd><a href="../../../../serialized-form.html#org.cientopolis.samplers.model.Sample">Serialized Form</a></dd>
-</dl>
 </li>
 </ul>
 </div>
