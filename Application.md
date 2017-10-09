@@ -7,7 +7,7 @@ The application object has 4 fields:
   - **url**: String. The url of the server to send HTTP POST message with the sample.
   - **paramName**: String. The param name of the HTTP POST message used to send the sample.
 - **googleMaps_API_KEY**: [OPTIONAL] String. Your Google API key. Only needed if you will use Location and Maps services (Location Step). If you dont have one, you can [get a Google API key](https://developers.google.com/maps/documentation/android-api/signup)
-
+- **mainHelpFileName**: [OPTIONAL] String. The file name of the HTML file containing the main application help. This file must be located with the SamplersConfig.json file. See the [Showing Help section](Showing-Help) form more details
 
 Example:
 ```
@@ -19,7 +19,8 @@ Example:
       "url" : "http://192.168.1.10/samplers/upload.php",
       "paramName" : "sample"
     },
-    "googleMaps_API_KEY" : "your_google_maps_API_KEY"
+    "googleMaps_API_KEY" : "your_google_maps_API_KEY",
+    "mainHelpFileName" : "mainhelp.html"
   } 
 }
 ```
