@@ -20,6 +20,7 @@
 * [Examples of use (use cases)](Examples-of-use-(use-cases))
   * [Example 1](Example-1)
   * [Example 2](Example-2)
+* [Showing Help](Showing-Help)
 * [Customization](Customization)
   * [Style and Colors](Customizing-Style-and-Colors)
   * [Language](Customizing-Language)
