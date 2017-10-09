@@ -11,3 +11,5 @@ Example:
   "nextStepId" : 2
 }
 ```
+### Note:
+To use this functionality you need to set the **googleMaps_API_KEY** in the [application object](Application) with your Google API key. If you dont have one, you can [get a Google API key](https://developers.google.com/maps/documentation/android-api/signup)
