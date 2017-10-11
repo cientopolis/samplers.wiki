@@ -8,6 +8,7 @@ Example:
   "id" : 1,
   "type" : "Photo",
   "text" : "Take a photo of your cat",
+  "helpFileName" : "help.html",
   "nextStepId" : 2
 }
 ```
