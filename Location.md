@@ -8,6 +8,7 @@ Example:
   "id" : 1,
   "type" : "Location",
   "text" : "Please, positionate the sample on the map",
+  "helpFileName" : "help.html",
   "nextStepId" : 2
 }
 ```
