@@ -16,6 +16,7 @@ Example:
   "inputType" : "text",
   "maxLength" : 50,
   "optional" : true,
+  "helpFileName" : "help.html",
   "nextStepId" : 2
 }
 ```
