@@ -19,12 +19,14 @@ Example:
         "id" : 2,
         "type" : "Location",
         "text" : "Please, positionate the sample on the map",
-        "nextStepId" : 3
+        "nextStepId" : 3,
+        "helpFileName" : "locationhelp.html"
       },
       {
         "id" : 3,
         "type": "MultipleSelect",
         "title" : "Select what you see",
+        "helpFileName" : "selecthelp.html",
         "options" : [
           {
             "id":1,
