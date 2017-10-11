@@ -10,6 +10,7 @@ Example:
   "id" : 1,
   "type" : "MultipleSelect",
   "title" : "Select what you see",
+  "helpFileName" : "help.html",
   "options" : [
     {
       "id":1,
