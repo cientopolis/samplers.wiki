@@ -13,7 +13,8 @@
         "url" : "http://192.168.1.10/samplers/upload.php",
         "paramName" : "sample"
         },
-    "googleMaps_API_KEY" : "your_google_maps_API_KEY"
+    "googleMaps_API_KEY" : "your_google_maps_API_KEY",
+    "mainHelpFileName" : "mainhelp.html"
   } ,
     
   "workflow": {
@@ -29,12 +30,14 @@
           "id":2,
           "type" : "Location",
           "text" : "Please, positionate the sample on the map",
+          "helpFileName" : "locationhelp.html",
           "nextStepId": 3
         },
         {
           "id":3,
           "type": "MultipleSelect",
           "title" : "Select what you see",
+          "helpFileName" : "multipleselecthelp.html",
           "nextStepId": 4,
           "options" : [
             {
@@ -60,6 +63,7 @@
           "id" : 4,
           "type": "SelectOne",
           "title" : "Select one",
+          "helpFileName" : "selectonehelp.html",
           "options" : [
             {
               "id":1,
@@ -87,6 +91,7 @@
           "id" : 5,
           "type" : "Photo",
           "text" : "Take a photo of your cat",
+          "helpFileName" : "photohelp.html",
           "nextStepId": 6
         },
         {
