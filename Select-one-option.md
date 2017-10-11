@@ -9,6 +9,7 @@ Example:
   "id" : 1,
   "type" : "SelectOne",
   "title" : "Select one option",
+  "helpFileName" : "help.html",
   "options" : [
     {
       "id":1,
