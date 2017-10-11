@@ -1,5 +1,11 @@
 ## Showing Help
 
+You can show help with Samplers by providing html files containing the help to show. The files must be located with the SamplersConfig.json file.
+
+**JavaScript is not enabled:** Due to the limitations of the basic WebView JavaScript is not enabled.
+See the [Android documentation](https://developer.android.com/reference/android/webkit/WebView.html) of the WebView</a> for details.
+
+
 Samplers provide two ways for showing help:
 * a main help
 * an individual help for each step
