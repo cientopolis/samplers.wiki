@@ -82,4 +82,6 @@ Example:
 </html>
 ```
 
+### Example result
+
 [![HTML Help example](https://raw.githubusercontent.com/cientopolis/samplers/master/images/mainhelp_sample.png)](https://raw.githubusercontent.com/cientopolis/samplers/master/images/mainhelp_sample.png)
