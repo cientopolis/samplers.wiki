@@ -84,7 +84,7 @@ A possible application that can be built is an application to relieve insects. T
                   },
                   {
                    "id":4, 
-                   "text":"I don\'t know",
+                   "text":"I dont know",
                    "nextStepId": 5
                   }
                  ]      
@@ -107,7 +107,7 @@ A possible application that can be built is an application to relieve insects. T
                   },
                   {
                    "id":3, 
-                   "text":"I don\'t know",
+                   "text":"I dont know",
                    "nextStepId": 6
                   }
                  ]      
@@ -135,7 +135,7 @@ A possible application that can be built is an application to relieve insects. T
                   },
                   {
                    "id":4, 
-                   "text":"I don\'t know",
+                   "text":"I dont know",
                    "nextStepId": 7
                   }
                  ]      
