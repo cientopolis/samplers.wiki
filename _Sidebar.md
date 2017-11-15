@@ -26,5 +26,3 @@
   * [Language](Customizing-Language)
 * [The Sample Result](Sample-Result)
 * [Javadoc](Javadoc)
-  * [Sample](Sample-Class)
-  * [StepResult](StepResult-Class)
