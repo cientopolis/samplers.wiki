@@ -17,6 +17,7 @@
       * [Insert Date](Insert-Date)
       * [Insert Time](Insert-Time)
       * [Record a Sound](Sound)
+      * [Record a Route](Route)
   * [Example of SamplersConfig.json](SamplersConfig.json-Example)
 * [Examples of use (use cases)](Examples-of-use-(use-cases))
   * [Example 1](Example-1)
