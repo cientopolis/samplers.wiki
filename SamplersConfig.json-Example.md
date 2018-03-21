@@ -113,8 +113,25 @@
           "sampleText" : "your comments",
           "inputType" : "text",
           "maxLength" : 50,
-          "optional" : true
+          "optional" : true,
+          "nextStepId" : 9
+        },
+        {
+          "id" : 1,
+          "type" : "Sound",
+          "text" : "Record the sound of your car",
+          "helpFileName" : "soundHelp.html",
+          "nextStepId" : 10
+        },
+        {
+          "id" : 10,
+          "type" : "Route",
+          "text" : "Record the route you run",
+          "interval" : 10000,
+          "mapZoom" : 18,
+          "helpFileName" : "routeHelp.html"
         }
+
     ]
   }
 }
