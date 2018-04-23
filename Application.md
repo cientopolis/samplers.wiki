@@ -14,7 +14,7 @@ The application object has 4 fields:
 - **authenticationOptional**: [OPTIONAL] Boolean. Sets where the authentication will be optional (true) or required (false)
 
 **Note:**
-To use authentication with google (the standard authentication provided by Samplers) you will need to register your application in Google to allow it.
+To use authentication with google (the standard authentication provided by Samplers) you will need to register your application in Google to allow it. See the [authentication section](Authentication) for more details
 
 Example:
 ```
