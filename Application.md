@@ -12,6 +12,10 @@ The application object has 4 fields:
 - **mainHelpFileName**: [OPTIONAL] String. The file name of the HTML file containing the main application help. This file must be located with the SamplersConfig.json file. See the [Showing Help section](Showing-Help) form more details
 - **authenticationEnabled**: [OPTIONAL] Boolean. Sets where the authentication will be enabled (true) or disabled (false).
 - **authenticationOptional**: [OPTIONAL] Boolean. Sets where the authentication will be optional (true) or required (false)
+
+**Note:**
+To use authentication with google (the standard authentication provided by Samplers) you will need to register your application in Google to allow it.
+
 Example:
 ```
 {
