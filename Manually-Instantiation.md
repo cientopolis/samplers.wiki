@@ -10,6 +10,10 @@
             // Optional if you will use authentication
             NetworkConfiguration.setPARAM_NAME_USER_ID("user_id");
             NetworkConfiguration.setPARAM_NAME_AUTHENTICATION_TYPE("authentication_type");
+
+            // Optional if you will use authentication, set the configuration
+            AuthenticationManager.setAuthenticationEnabled(true);
+            AuthenticationManager.setAuthenticationOptional(true);
             ```
     
     - You can create your own Main Activity and start the TakeSampleActivity like this:
@@ -21,4 +25,4 @@
         intent.putExtra(TakeSampleActivity.EXTRA_WORKFLOW, workflow);
         startActivity(intent);
         ```
-    You will need to set the NetworkConfiguration like the above example too.
+    You will need to set the NetworkConfiguration and set the authentication configuration (optional) like the above example too.
