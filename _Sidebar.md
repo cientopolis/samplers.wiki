@@ -23,6 +23,7 @@
   * [Example 1](Example-1)
   * [Example 2](Example-2)
 * [Showing Help](Showing-Help)
+* [Using Authentication](Authentication)
 * [Customization](Customization)
   * [Style and Colors](Customizing-Style-and-Colors)
   * [Language](Customizing-Language)
