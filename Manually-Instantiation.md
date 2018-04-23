@@ -6,7 +6,10 @@
         2. Override the **onCreate()** method and set the NetworkConfiguration:
             ```java
             NetworkConfiguration.setURL("http://192.168.1.10/samplers/upload.php");
-            NetworkConfiguration.setPARAM_NAME("sample");
+            NetworkConfiguration.setPARAM_NAME_SAMPLE("sample");
+            // Optional if you will use authentication
+            NetworkConfiguration.setPARAM_NAME_USER_ID("user_id");
+            NetworkConfiguration.setPARAM_NAME_AUTHENTICATION_TYPE("authentication_type");
             ```
     
     - You can create your own Main Activity and start the TakeSampleActivity like this:
