@@ -3,7 +3,7 @@
 1. Create a Main Activity
     - You can create a class inherited from **SamplersMainActivity**. You will need to:
         1. Implement the **getWorkflow()** method and return the Workflow to pass to the TakeSampleActivity
-        2. Override the **onCreate()** method and set the NetworkConfiguration:
+        2. On the **onCreate()** method and set the NetworkConfiguration:
             ```java
             NetworkConfiguration.setURL("http://192.168.1.10/samplers/upload.php");
             NetworkConfiguration.setPARAM_NAME_SAMPLE("sample");
