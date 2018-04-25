@@ -49,5 +49,6 @@ AuthenticationManager.setAuthenticationOptional(true);
 Once you have configured the Authentication params, Samplers will show a Login Fragment the first time the user tries to take a sample, to prompt him to login with Google. If the authentication is optional, Samplers shows a button to skip the login and continue with the taking of the sample.
 When the sample is sent, the user id and the authentication type is sent with it.
 
+## Using a custom authentication method
 
 
