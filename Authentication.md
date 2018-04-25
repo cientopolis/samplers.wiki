@@ -3,10 +3,43 @@
 Samplers provides authentication with Google, but you will need to [register you Application in Google](https://developers.google.com/identity/sign-in/android/start-integrating). There, follow the steps to **Configure a Google API Console project**. You will need to provide your application's name and package name, and also the SHA-1 hash of your signing certificate.
 
 Once you have registered your application in Google, you have to configure Samplers to enable authentication:
-*  **If you are using gradle class generator:**
-    You need to configure the params in the [application object](Application):
-    * Set the **authenticationEnabled** param to **true** to enable authentication.
-    * Set the **authenticationOptional** param to **true** if you want the authentication to be optional, or to **false** if you want the authentication to be required.
+
+## If you are using gradle class generator:
+You need to configure the params in the [application object](Application):
+  * Set the **authenticationEnabled** param to **true** to enable authentication.
+  * Set the **authenticationOptional** param to **true** if you want the authentication to be optional, or to **false** if you want the authentication to be required.
     * In the **networkConfiguration** you will need to set the **paramNameUserId** and **paramNameAuthenticationType** params to the param name of the HTTP POST message used to send the user id and authentication type respectively.
 
-*  **If you are instantiating Samplers manually:**
+Example:
+```xml
+{
+  "application": {
+    "title" : "Samplers Hello World App",
+    "welcomeMessage" : "Welcome to your first Samplers App!",
+    "networkConfiguration" : {
+      "url" : "http://192.168.1.10/samplers/upload.php",
+      "paramName" : "sample",
+      "paramNameUserId" : "user_id",
+      "paramNameAuthenticationType" : "authentication_type"
+    },
+    "authenticationEnabled" : true,
+    "authenticationOptional" : true
+  } 
+}
+```
+
+
+## If you are instantiating Samplers manually:
+You will need to set the Network and Authentication configuration on the **onCreate()** method of your MainActivity
+
+```java
+NetworkConfiguration.setURL("http://192.168.1.10/samplers/upload.php");
+NetworkConfiguration.setPARAM_NAME_SAMPLE("sample");
+// Set the authentication params of the Network Configuration
+NetworkConfiguration.setPARAM_NAME_USER_ID("user_id");
+NetworkConfiguration.setPARAM_NAME_AUTHENTICATION_TYPE("authentication_type");
+
+// Set the authenticationconfiguration
+AuthenticationManager.setAuthenticationEnabled(true);
+AuthenticationManager.setAuthenticationOptional(true);
+```
