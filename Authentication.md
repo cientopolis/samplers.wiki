@@ -53,7 +53,7 @@ When the sample is sent, the user id and the authentication type ('google' by de
 You can also use a custom authentication method by defining your own Login Fragment and Custom User class (or classes if you will provide login with several APIs, like Facebook, Google, Yahoo, etc.) and then Samplers will send with the sample the user id and authentication type selected to login.
 
 ### 1. Defining your own Login Fragment:
-You need to create a fragment, by extending the LoginFragment class and tell the AuthenticationManager to use it like this:
+You need to create a fragment, by **extending the LoginFragment class** and tell the AuthenticationManager to use it like this:
 
 ```java
 AuthenticationManager.setLoginFragmentClass(MyCustomLoginFragment.class);
