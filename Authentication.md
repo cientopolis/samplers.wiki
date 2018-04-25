@@ -47,8 +47,20 @@ AuthenticationManager.setAuthenticationOptional(true);
 ***
 
 Once you have configured the Authentication params, Samplers will show a Login Fragment the first time the user tries to take a sample, to prompt him to login with Google. If the authentication is optional, Samplers shows a button to skip the login and continue with the taking of the sample.
-When the sample is sent, the user id and the authentication type is sent with it.
+When the sample is sent, the user id and the authentication type ('google' by default) is sent with it.
 
 ## Using a custom authentication method
+You can also use a custom authentication method by defining your own Login Fragment and Custom User class (or classes if you will provide login with several APIs, like Facebook, Google, Yahoo, etc.) and then Samplers will send with the sample the user id and authentication type selected to login.
+
+1. Defining your own Login Fragment:
+You need to create a fragment, by extending the LoginFragment class.
+The login process and the interaction with the APIs are your responsibility, but after the user is logged in your selected API you need to call the **login()** method on the **AuthenticationManager** and the **onLogin()** method on the **mListener** like this:
+
+```java
+if (loginOK) {
+  AuthenticationManager.login(user, getActivity().getApplicationContext());
+  mListener.onLogin(user);
+}
+```
 
 
