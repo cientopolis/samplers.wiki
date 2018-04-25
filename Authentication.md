@@ -4,7 +4,7 @@ Samplers provides authentication with Google, but you will need to [register you
 
 Once you have registered your application in Google, you have to configure Samplers to enable authentication:
 
-## If you are using gradle class generator:
+### a) If you are using gradle class generator:
 You need to configure the params in the [application object](Application):
   * Set the **authenticationEnabled** param to **true** to enable authentication.
   * Set the **authenticationOptional** param to **true** if you want the authentication to be optional, or to **false** if you want the authentication to be required.
@@ -29,7 +29,7 @@ Example:
 ```
 
 
-## If you are instantiating Samplers manually:
+### b) If you are instantiating Samplers manually:
 You will need to set the Network and Authentication configuration on the **onCreate()** method of your MainActivity
 
 ```java
