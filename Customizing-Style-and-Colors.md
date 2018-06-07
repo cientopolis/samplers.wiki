@@ -10,6 +10,9 @@ This example changes the colors of the Action bar and the Activity bar:
 <item name="activityBar_text" type="color">@color/white</item>
 ```
 
+[![HTML Help example](https://raw.githubusercontent.com/cientopolis/samplers/master/images/action_bar_activity_bar.png)](https://raw.githubusercontent.com/cientopolis/samplers/master/images/action_bar_activity_bar.png)
+
+
 # Customizing Style
 To customize the Styles and Themes you need to override the values contained in the Samplers Framework [styles.xml](https://github.com/cientopolis/samplers/blob/master/samplersFramework/src/main/res/values/styles.xml) and put your desired values into your app styles.xml.
 
