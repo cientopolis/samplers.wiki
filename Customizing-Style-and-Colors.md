@@ -1,5 +1,5 @@
 # Customizing Colors
-To customize the colors you need to override the values contained in the Samplers Framework [colors.xml](https://github.com/cientopolis/samplers/blob/master/samplersFramework/src/main/res/values/colors.xml) and put your desired values into your app styles.xml.
+To customize the colors you need to override the values contained in the Samplers Framework [colors.xml](https://github.com/cientopolis/samplers/blob/master/samplersFramework/src/main/res/values/colors.xml) and put your desired values into your app colors.xml.
 
 This example changes the colors of the Action bar and the Activity bar:
 ```xml
