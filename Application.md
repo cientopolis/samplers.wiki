@@ -1,5 +1,5 @@
 ## The application object
-The application object has 4 fields:
+The application object has 3 required fields and 4 optional fields:
 
 - **title**: String. It's the application title or name.
 - **welcomeMessage**: String. It's the message showed in the MyMainSamplersActivity 
