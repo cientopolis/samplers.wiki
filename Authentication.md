@@ -8,7 +8,7 @@ Once you have registered your application in Google, you have to configure Sampl
 You need to configure the params in the [application object](Application):
   * Set the **authenticationEnabled** param to **true** to enable authentication.
   * Set the **authenticationOptional** param to **true** if you want the authentication to be optional, or to **false** if you want the authentication to be required.
-    * In the **networkConfiguration** you will need to set the **paramNameUserId** and **paramNameAuthenticationType** params to the param name of the HTTP POST message used to send the user id and authentication type respectively.
+  * In the **networkConfiguration** you will need to set the **paramNameUserId** and **paramNameAuthenticationType** params to the param name of the HTTP POST message used to send the user id and authentication type respectively.
 
 Example:
 ```xml
